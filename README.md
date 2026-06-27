@@ -1,4 +1,3 @@
-``markdown
 # 🤖 Agentic RAG with Groq & Docker TEI
 
 An intelligent, 100% free-tier Retrieval-Augmented Generation (RAG) system built with Agno, leveraging Groq (Llama 3.3) for blazing-fast inference and a locally containerized Hugging Face Text Embeddings Inference (TEI) server for processing.
@@ -155,5 +154,3 @@ Contributions are welcome! Please feel free to submit issues, feature requests, 
 ## 📜 License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
-
-```
